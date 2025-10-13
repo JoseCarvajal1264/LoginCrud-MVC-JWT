@@ -1,0 +1,11 @@
+com\jose\logincrud\security\JwtUtil.class
+com\jose\logincrud\config\DataLoader.class
+com\jose\logincrud\config\SecurityConfig.class
+com\jose\logincrud\repository\UsuarioRepository.class
+com\jose\logincrud\controller\AuthController.class
+com\jose\logincrud\controller\UsuarioRestController.class
+com\jose\logincrud\config\UserConfig.class
+com\jose\logincrud\service\UsuarioService.class
+com\jose\logincrud\security\JwtAuthFilter.class
+com\jose\logincrud\entity\Usuario.class
+com\jose\logincrud\LoginCrudBackendApplication.class

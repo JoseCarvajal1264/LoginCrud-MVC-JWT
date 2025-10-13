@@ -1,0 +1,12 @@
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\config\CorsConfig.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\config\DataLoader.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\config\SecurityConfig.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\config\UserConfig.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\controller\AuthController.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\controller\UsuarioRestController.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\entity\Usuario.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\LoginCrudBackendApplication.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\repository\UsuarioRepository.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\security\JwtAuthFilter.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\security\JwtUtil.java
+C:\Users\JOSE LUIS\Desktop\LoginCrud\backend\src\main\java\com\jose\logincrud\service\UsuarioService.java
