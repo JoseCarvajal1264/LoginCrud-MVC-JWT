@@ -1,0 +1,45 @@
+<div class="usuarios-container">
+  <h2>Gestión de Usuarios</h2>
+
+  <!-- 📌 Tabla de usuarios -->
+  <table class="usuarios-table" *ngIf="usuarios.length > 0; else noUsuarios">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Usuario</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let u of usuarios">
+        <td>{{ u.id }}</td>
+        <td>{{ u.username }}</td>
+        <td>
+          <button class="btn btn-editar" (click)="editar(u)">Editar</button>
+          <button class="btn btn-eliminar" (click)="eliminar(u.id)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noUsuarios>
+    <p style="color: white;">No hay usuarios registrados.</p>
+  </ng-template>
+
+  <!-- 📌 Formulario de creación -->
+  <div class="form-container">
+    <h3>Crear nuevo usuario</h3>
+    <input type="text" [(ngModel)]="nuevo.username" placeholder="Nombre de usuario" />
+    <input type="password" [(ngModel)]="nuevo.password" placeholder="Contraseña" />
+    <button class="btn btn-crear" (click)="crear()">Crear</button>
+  </div>
+
+  <!-- 📌 Formulario de edición -->
+  <div class="form-container" *ngIf="editando">
+    <h3>Editar usuario</h3>
+    <input type="text" [(ngModel)]="editando.username" placeholder="Nuevo nombre de usuario" />
+    <input type="password" [(ngModel)]="editando.password" placeholder="Nueva contraseña (opcional)" />
+    <button class="btn btn-editar" (click)="guardarEdicion()">Guardar</button>
+    <button class="btn btn-eliminar" (click)="cancelarEdicion()">Cancelar</button>
+  </div>
+</div>

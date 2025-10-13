@@ -1,0 +1,120 @@
+/* 📌 Contenedor principal */
+.usuarios-container {
+  padding: 2rem;
+  background: linear-gradient(135deg, #00a8ff, #005f9e);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 📌 Título */
+.usuarios-container h2 {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* 📌 Tabla */
+.usuarios-table {
+  width: 100%;
+  max-width: 800px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.usuarios-table th,
+.usuarios-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.usuarios-table th {
+  background-color: #007acc;
+  color: white;
+  font-weight: 600;
+}
+
+.usuarios-table tr:nth-child(even) {
+  background-color: #f3f4f6;
+}
+
+.usuarios-table tr:hover {
+  background-color: #e2e8f0;
+}
+
+/* 📌 Botones */
+.btn {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+  margin-right: 0.3rem;
+}
+
+.btn-crear {
+  background-color: #007acc;
+  color: white;
+}
+
+.btn-crear:hover {
+  background-color: #005f9e;
+}
+
+.btn-editar {
+  background-color: #198754;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #146c43;
+}
+
+.btn-eliminar {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background-color: #bb2d3b;
+}
+
+/* 📌 Formularios */
+.form-container {
+  background: white;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.form-container h3 {
+  color: #007acc;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #007acc;
+}
