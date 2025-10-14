@@ -43,7 +43,7 @@ This project is a **full stack application** that allows users to log in securel
 - 🌱 **Spring Boot**
 - 🔐 **Spring Security + JWT**
 - 🗃️ **JPA / Hibernate**
-- 🧪 **H2 / MySQL (optional)**
+- 🧪 **H2 / MySQL**
 
 ### Frontend
 - ⚡ **Angular 17**
@@ -73,7 +73,7 @@ root/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/JoseCarvajal1264/LoginCrud-MVC-JWT
 cd your-repository
 ```
 
